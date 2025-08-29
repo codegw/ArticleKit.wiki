@@ -1,4 +1,4 @@
-ArticleKit supports two primary methods for creating articles: using Swift structs or JSON. This flexibility allows you to choose the approach that best fits your workflow.
+ArticleKit supports two primary methods for creating articles, using Swift structs or JSON. This flexibility allows you to choose the approach that best fits your workflow.
 
 ## Swift-Based Article Creation
 
@@ -34,7 +34,6 @@ let articleKitIntroduction = Article(
             "Multiple predefined styles: classic, modern, newspaper, reading, and developer",
             "Complete JSON serialization support for dynamic content",
             "Built-in accessibility features with VoiceOver support",
-            "Automatic Dark Mode adaptation with custom theme support"
         ]),
         .heading("Quick Start"),
         .body("Creating your first article takes just a few lines of code:"),
@@ -58,7 +57,7 @@ ArticleKit supports both local assets and remote URLs:
 .author("John Doe", avatarImage: .asset(name: "john-avatar"))
 
 // Content image from assets
-.image(.asset(name: "xcode-screenshot"), caption: "Xcode IDE interface")
+.image(.asset(name: "xcode-screenshot"), caption: "Xcode interface")
 ```
 
 ### Remote URLs
@@ -67,11 +66,11 @@ ArticleKit supports both local assets and remote URLs:
 .heroImage(.remote(url: URL(string: "https://example.com/hero.jpg")!))
 
 // Author avatar from remote URL
-.author("Jane Smith", avatarImage: .remote(url: URL(string: "https://github.com/janesmith.avatar")!))
+.author("John Doe", avatarImage: .remote(url: URL(string: "https://github.com/example.avatar")!))
 
 // Content image from remote URL
-.image(.remote(url: URL(string: "https://api.example.com/charts/data.png")!), 
-       caption: "Real-time analytics dashboard")
+.image(.remote(url: URL(string: "https://example.com/coffee.png")!), 
+       caption: "A cappuccino is a coffee drink made with equal parts espresso, steamed milk, and milk foam")
 ```
 
 ## JSON-Based Article Creation
@@ -119,9 +118,9 @@ ArticleKit uses a clean, type-discriminated JSON format:
 {
   "type": "author",
   "author": {
-    "name": "Sarah Johnson",
+    "name": "John Doe",
     "bio": "Technical writer and developer",
-    "avatarImage": { "remote": { "url": "https://avatars.example.com/sarah.jpg" }}
+    "avatarImage": { "remote": { "url": "https://example.com/avatar.jpg" }}
   }
 }
 ```
@@ -166,7 +165,6 @@ ArticleKit uses a clean, type-discriminated JSON format:
         "Multiple predefined styles: classic, modern, newspaper, reading, and developer",
         "Complete JSON serialization support for dynamic content",
         "Built-in accessibility features with VoiceOver support",
-        "Automatic Dark Mode adaptation with custom theme support"
       ]
     }
   ]
