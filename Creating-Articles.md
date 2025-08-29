@@ -1,5 +1,3 @@
-# Creating Articles
-
 ArticleKit supports two primary methods for creating articles: using Swift structs or JSON. This flexibility allows you to choose the approach that best fits your workflow.
 
 ## Swift-Based Article Creation
