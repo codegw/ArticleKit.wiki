@@ -69,7 +69,7 @@ Flexible content creation:
 ## Documentation
 
 ### Essential Guides
-- [Creating Articles](https://github.com/codegw/ArticleKit/wiki/Crearing-Articles) - Swift and JSON article creation
+- [Creating Articles](https://github.com/codegw/ArticleKit/wiki/Creating-Articles) - Swift and JSON article creation
 - [Styling Guide](https://github.com/codegw/ArticleKit/wiki/Styling-Guide) - Themes, fonts, and customization
 
 ### Reference Materials  
