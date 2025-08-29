@@ -69,9 +69,8 @@ Flexible content creation:
 ## Documentation
 
 ### Essential Guides
-- [Getting Started](getting-started.md) - Installation and first article
-- [Creating Articles](creating-articles.md) - Swift and JSON article creation
-- [Styling Guide](styling-guide.md) - Themes, fonts, and customization
+- [Creating Articles](https://github.com/codegw/ArticleKit/wiki/Crearing-Articles) - Swift and JSON article creation
+- [Styling Guide](https://github.com/codegw/ArticleKit/wiki/Styling-Guide) - Themes, fonts, and customization
 
 ### Reference Materials  
-- [API Functions](api-functions.md) - Complete API documentation
+- [API Functions](https://github.com/codegw/ArticleKit/wiki/API-Functions) - Complete API documentation
