@@ -54,21 +54,25 @@ Each theme defines:
 
 ### Color Contrast Guidelines
 
-When creating custom themes, ensure WCAG AA compliance:
-- Text-to-background contrast ratio: minimum 4.5:1
-- Large text (18pt+): minimum 3:1  
-- Interactive elements: minimum 3:1
+When creating custom themes, ensure at least **WCAG 2.1 AA compliance**.  
+You can check colors using the [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/).
 
-```swift
-// Good contrast example
-let customTheme = ArticleThemeConfiguration(
-    backgroundColor: Color.white,
-    textColor: Color(red: 0.2, green: 0.2, blue: 0.2), // 10.4:1 ratio
-    accentColor: Color.blue,
-    secondaryColor: Color(red: 0.4, green: 0.4, blue: 0.4), // 5.7:1 ratio
-    cardBackground: Color(red: 0.98, green: 0.98, blue: 0.98)
-)
-```
+**Minimum contrast ratios:**
+- Normal text: **4.5:1**
+- Large text (18pt+ or 14pt bold): **3:1**
+
+**Why it matters:**
+Adequate contrast makes text easier to read for everyone, including users with low vision or color blindness, and is a baseline requirement for accessibility compliance.
+
+**Best practices:**
+- Always test text on the **actual background** it will be used with
+- Consider both light and dark modes
+- Where possible, aim for **WCAG AAA**  
+  (7:1 for normal text, 4.5:1 for large text) for maximum readability
+
+**Examples:**
+- ✅ Dark gray `#333333` on white = **12.63:1** (AAA compliant)  
+- ❌ Light gray `#AAAAAA` on white = **2.32:1** (fails AA)
 
 ## Typography Configuration
 
