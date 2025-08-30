@@ -254,17 +254,3 @@ public var errorDescription: String? {
     }
 }
 ```
-
-#### Comprehensive Error Handling
-
-```swift
-func loadArticle(from jsonString: String) -> Result<Article, Error> {
-    do {
-        let article = try Article.from(jsonString: jsonString)
-        return .success(article)
-    } catch ArticleError.invalidJSON {
-        // Log specific JSON parsing issues
-        print("JSON parsing failed - check structure
-    }
-}
-```
