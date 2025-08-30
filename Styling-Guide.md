@@ -48,7 +48,7 @@ ArticleKit supports multiple color themes that adapt to your app's aesthetic:
 Each theme defines:
 - **Background Color**: Main article background
 - **Text Color**: Primary text color
-- **Accent Color**: Links, highlights, and interactive elements
+- **Accent Color**: Highlights, and quotation marks
 - **Secondary Color**: Captions, metadata, and secondary text
 - **Card Background**: Code blocks, quotes, and card elements
 
